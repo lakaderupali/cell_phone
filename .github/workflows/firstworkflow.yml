@@ -1,9 +1,9 @@
-name : first workflow
-on:workflow-dispatch
+name: first workflow
+on: workflow_dispatch
+
 jobs:
-first-job:
-runs-on:Ubuntu-lates
-steps:
--name:print greeting
-run :echo "hello world"
-         
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: print greeting
+        run: echo "hello world"
